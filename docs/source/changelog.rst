@@ -27,6 +27,38 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+learning-log 0.3.11 (2026-12-09)
+================================
+
+New features
+------------
+
+-  (`#642 <https://github.com/kevinbowen777/learning-log/642>`_): Add support for Python 3.15
+
+-  (`#642 <https://github.com/kevinbowen777/learning-log/642>`_): Upgrade Django to 6.1.4
+
+
+Security updated
+----------------
+
+- : Update django-allauth to 65.23.0
+
+- : Update psycopg to 3.3.9
+
+-  (`#638 <https://github.com/kevinbowen777/learning-log/638>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+- : Update coverage to 7.17.5
+
+- : Update djlint to 1.54.2
+
+- : Update gunicorn to 27.0.1
+
+-  (`#637 <https://github.com/kevinbowen777/learning-log/637>`_): Upgrade BitBucket remote repo URL
+
 learning-log 0.3.10 (2026-11-11)
 ================================
 

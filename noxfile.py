@@ -4,7 +4,7 @@ import tempfile
 
 import nox
 
-PYTHON_VERSIONS = ["3.12", "3.13", "3.14"]
+PYTHON_VERSIONS = ["3.12", "3.13", "3.14", "3.15"]
 nox.options.sessions = ["audit", "lint", "coverage", "tests"]
 locations = (
     "accounts",

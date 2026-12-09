@@ -12,7 +12,7 @@ jobs:
     environment: github-pages
     strategy:
       matrix:
-        python-version: ["3.12", "3.13", "3.14"]
+        python-version: ["3.12", "3.13", "3.14", "3.15"]
     name: Python ${{ matrix.python-version }} learning-log
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -25,7 +25,7 @@ jobs:
           allow-prereleases: true
           architecture: x64
       - run: pip install nox==2026.10.20
-      - run: pip install poetry==2.5.1
+      - run: pip install poetry==2.5.3
       - run: pip install poetry-plugin-export==1.10.1
       - run: nox -s lint-${{ matrix.python-version }} # zizmor: ignore[template-injection]
         env:

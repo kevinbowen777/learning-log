@@ -37,7 +37,7 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/Riverside-Healthcare/djLint
-    rev: v1.54.2
+    rev: v1.54.8
     hooks:
       - id: djlint-reformat-django
         exclude: "htmlcov"
@@ -45,7 +45,7 @@ repos:
         exclude: "htmlcov"
 
   - repo: https://github.com/sphinx-contrib/sphinx-lint
-    rev: v1.0.2
+    rev: v1.1.0
     hooks:
       - id: sphinx-lint
 

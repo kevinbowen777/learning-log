@@ -1,6 +1,6 @@
 """With these settings, tests run faster."""
 
-from .settings import *  # noqa
+from .settings import *  # ruff: ignore[star-import]
 
 # GENERAL
 # ------------------------------------------------------------------------------
@@ -41,7 +41,7 @@ PASSWORD_HASHERS = ["django.contrib.auth.hashers.MD5PasswordHasher"]
 #     )
 # ]
 # The following is being used in updated django-cookiecutter - 20230801
-TEMPLATES[0]["OPTIONS"]["debug"] = True  # type: ignore # noqa: F405
+TEMPLATES[0]["OPTIONS"]["debug"] = True  # type: ignore # ruff: ignore[possibly-undefined-name-with-star-import]
 
 # EMAIL
 # ------------------------------------------------------------------------------

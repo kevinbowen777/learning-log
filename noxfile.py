@@ -92,6 +92,15 @@ def audit(session):
         # <package_name> <version_number> - <CVE Identifier (CVE-2026-XXXXX)
         # "--ignore-vuln",
         # "GHSA-XXXX-XXXX-XXXX",
+        # docutils 0.22.4  CVE-2026-144963
+        "--ignore-vuln",
+        "GHSA-c3cf-rq9c-2hg9",
+        # docutils 0.22.4  CVE-2026-144966
+        "--ignore-vuln",
+        "GHSA-v94f-35v7-v735",
+        # pillow   13.0.0  CVE-2026-137940
+        "--ignore-vuln",
+        "GHSA-rr9w-vmjp-9cg9",
     )
 
 

@@ -5,11 +5,11 @@ description = "A Django web application for creating learning lists"
 requires-python = ">=3.12.0"
 dependencies = [
     "Django (==6.1.4)",
-    "django-allauth (==65.23.1)",
-    "environs[django] (==15.3.0)",
+    "django-allauth (==65.23.4)",
+    "environs[django] (==15.3.1)",
     "django-extensions (==4.1.0)",
     "whitenoise (==6.12.0)",
-    "psycopg[binary] (==3.3.10)",
+    "psycopg[binary] (==3.3.11)",
     "Pillow (==13.0.0)",
     "gunicorn (==27.0.1)",
     "crispy-bootstrap4 (==2026.2)",
@@ -59,27 +59,27 @@ package-mode = false
 python = ">=3.12.0, <3.16.0"
 
 [tool.poetry.group.dev.dependencies]
-django-debug-toolbar = "9.0.0"
-pre-commit = ">=4.0, <5.0"
-ruff = ">=0.8, <1.0"
-nox = "2026.10.20"
-pytest = ">=9.0, <10.0"
-pytest-cov = ">=7.0.0, <8.0"
-pytest-django = ">=4.5.2, <5.0.0"
-pytest-sugar = "1.1.1"
 coverage = { version = ">=7.0.0, <8.0.0", extras = ["toml"] }
-django-coverage-plugin = ">=3.2.0, <3.3.0"
-sphinx = "9.1.0"
 djlint = ">=1.50.0, <1.60.0"
-sphinx-lint = "1.1.0"
-factory-boy = "3.3.3"
-werkzeug = ">=3.1, <4.0"
-pyopenssl = ">=26.0, <27.0"
-furo = "2025.12.19"
+ruff = ">=0.8, <1.0"
+django-coverage-plugin = "3.2.2"
+django-debug-toolbar = "9.0.0"
 django-types = "0.25.0"
+factory-boy = "3.3.3"
+furo = "2025.12.19"
+myst-parser = "5.2.1"
+nox = "2026.12.24"
 pip-audit = "2.10.1"
+pre-commit = "4.7.0"
+pyopenssl = "26.5.1"
+pytest = "9.2.0"
+pytest-cov = "7.1.0"
+pytest-django = "4.14.0"
+pytest-sugar = "1.1.1"
+sphinx = "9.1.0"
+sphinx-lint = "1.1.0"
 towncrier = "26.9.0"
-myst-parser = "5.2.0"
+werkzeug = "3.1.9"
 
 [tool.poetry.requires-plugins]
 poetry-plugin-export = ">=1.10.1"
@@ -240,11 +240,14 @@ unfixable = []
 dummy-variable-rgx = "^(_+|(_+[\\p{XID_Continue}]*[\\p{XID_Continue}--_]+?))$"
 
 [tool.ruff.lint.per-file-ignores]
-"**/migrations/*.py" = ["E501", "RUF012"]
-"**/settings.py" = ["E501", "F403", "F405"]
-"**/tests.py" = ["S101"]
-"**/test*.py" = ["S101"]
-"docs/source/conf.py" = ["A001"]
+"**/migrations/*.py" = ["line-too-long", "mutable-class-default"]
+"**/settings.py" = [
+    "line-too-long",
+    "star-import",
+    "possibly-undefined-name-with-star-import"
+]
+"**/test*.py" = ["assert"]
+"docs/source/conf.py" = ["builtin-variable-shadowing"]
 
 [tool.ruff.lint.mccabe]
 # Unlike Flake8, default to a complexity level of 10.

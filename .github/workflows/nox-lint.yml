@@ -25,7 +25,7 @@ jobs:
           allow-prereleases: true
           architecture: x64
       - run: pip install nox==2026.10.20
-      - run: pip install poetry==2.5.3
+      - run: pip install poetry==2.5.4
       - run: pip install poetry-plugin-export==1.10.1
       - run: nox -s lint-${{ matrix.python-version }} # zizmor: ignore[template-injection]
         env:
